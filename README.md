@@ -3,7 +3,7 @@
 Code, splits and results for
 
 > **Does Local Data Beat ImageNet at Laboratory Scale? A Budget-Matched Study of Self-Supervised Pretraining and
-> Near-Duplicate Inflation in Agricultural Vision** (IEEE Access, under review).
+> Near-Duplicate Inflation in Agricultural Vision** (IEEE Access).
 
 The study holds the self-supervised method fixed (DINO, ViT-S/16) and asks whether a laboratory should pretrain on its
 own unlabeled images or reuse ImageNet-scale representations. Local data and ImageNet subsets are compared at
