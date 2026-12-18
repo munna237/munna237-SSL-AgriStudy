@@ -91,3 +91,14 @@ All notebooks in this zip carry the updated shared library (new checkpoint names
   `detector_scores.npz`, `same_label_by_cosine_bin.csv`, `within_train_duplicates.csv`, `plantdoc_*`).
 * Then, from `scripts/`: `make_dupgrid.py` (Fig. 3), `make_families.py` (`holm_families.csv`, Table S12) and
   `make_supplement.py <results/tables>` (supplement; reads `results/supplementary_data/`, override with `SSL_SUPP_DATA`).
+
+## Final revision after acceptance (December 2026) — CPU only, about 1.5–2.5 hours
+
+| Step | Notebook | Runtime | Why |
+|---|---|---|---|
+| G1 | **18_revision_analyses_CPU** | CPU; ~1.5–2.5 h, mostly random-init feature extraction | class retention and balanced accuracy on the de-duplicated test sets; random-init ViT-S/16 linear-probe baseline; grouped re-split (connected components of cosine ≥ 0.95, MD5 and pHash ≤ 8 over all images) with refit linear probes |
+
+* Needs notebooks 11 and 14 to have run (cached features, hashes, drop sets).
+* Brings back `results_v2/18_revision/`. Its files are in `results/supplementary_data/`: `class_retention.csv`, `balanced_accuracy.csv`, `random_init_baseline.csv`, `grouped_resplit_tests.csv` and `grouped_splits.csv.gz`.
+* `grouped_splits.csv.gz` gives, for RiceLeafDiseaseBD (split seeds 0–2) and FloraBD (seed 0), each image's relative path, label, group id, original split and grouped split. The groups come from image similarity, not acquisition metadata.
+* `scripts/make_supplement.py` builds Tables S15–S18 from these files.

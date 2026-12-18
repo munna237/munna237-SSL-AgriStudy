@@ -1,0 +1,414 @@
+dataset,class,test (full),kept cos0.95,kept cos0.95 (%),kept cos0.95+phash8,kept cos0.95+phash8 (%)
+FloraBD,Arabian jasmine,90,44,48.9,44,48.9
+FloraBD,Blue Plumbago,69,9,13.0,9,13.0
+FloraBD,Chinese Ixora,88,48,54.5,48,54.5
+FloraBD,Cosmos Flower,49,12,24.5,12,24.5
+FloraBD,Costus Speciosus,29,18,62.1,18,62.1
+FloraBD,Crape Myrtle,28,17,60.7,17,60.7
+FloraBD,Crepe Jasmine,54,25,46.3,25,46.3
+FloraBD,Crown Flower,79,34,43.0,34,43.0
+FloraBD,Duranta,59,24,40.7,24,40.7
+FloraBD,Egyptian starcluster,85,13,15.3,13,15.3
+FloraBD,Euphorbia milii,51,17,33.3,17,33.3
+FloraBD,Fairy Duster,49,8,16.3,8,16.3
+FloraBD,Firecracker Flower,80,44,55.0,44,55.0
+FloraBD,Frangipani,96,28,29.2,28,29.2
+FloraBD,Ground Orchid,43,21,48.8,21,48.8
+FloraBD,Ixora Yellow,74,25,33.8,25,33.8
+FloraBD,Litchi Tomato,78,36,46.2,36,46.2
+FloraBD,Marvel of Peru,61,18,29.5,18,29.5
+FloraBD,Mendevilla,41,9,22.0,9,22.0
+FloraBD,Milky Way,58,14,24.1,14,24.1
+FloraBD,Minnie Root,68,23,33.8,23,33.8
+FloraBD,Moss Rose,74,29,39.2,29,39.2
+FloraBD,Night-Blooming Jasmine,44,25,56.8,25,56.8
+FloraBD,Oleander,65,19,29.2,19,29.2
+FloraBD,Paper flower  Pink,77,65,84.4,65,84.4
+FloraBD,Pink Madagascar Periwinkle,85,22,25.9,22,25.9
+FloraBD,Pink Rain Lily,59,13,22.0,13,22.0
+FloraBD,Rangoon Creeper,53,19,35.8,19,35.8
+FloraBD,Red Musunda Flower,73,27,37.0,27,37.0
+FloraBD,Red Rose,80,27,33.8,27,33.8
+FloraBD,Single Crepe Jasmine,85,29,34.1,29,34.1
+FloraBD,Slender Goldshower,66,15,22.7,15,22.7
+FloraBD,Start Jasmine,72,20,27.8,20,27.8
+FloraBD,Sweet Autumn clematis,85,30,35.3,30,35.3
+FloraBD,Tridax Daisy,51,5,9.8,5,9.8
+FloraBD,Wedelia,83,12,14.5,12,14.5
+FloraBD,West Indian Lantana,57,10,17.5,10,17.5
+FloraBD,White China Rose,47,13,27.7,13,27.7
+FloraBD,White Furush Flower,76,60,78.9,60,78.9
+FloraBD,White Ixora,68,31,45.6,31,45.6
+FloraBD,White Madagascar Periwinkle,69,13,18.8,13,18.8
+FloraBD,White Mussaenda,60,51,85.0,51,85.0
+FloraBD,White Rain Lily,31,7,22.6,7,22.6
+FloraBD,White Rose,56,18,32.1,18,32.1
+FloraBD,Yellow Allamanda,70,10,14.3,10,14.3
+RiceLeaf,Blast,200,73,36.5,73,36.5
+RiceLeaf,Brown spot,328,77,23.5,75,22.9
+RiceLeaf,Healthy,237,82,34.6,82,34.6
+RiceLeaf,Leaf smut,110,51,46.4,51,46.4
+RiceLeaf,Rice Tungro,338,110,32.5,108,32.0
+RiceLeaf,Sheath blight,259,146,56.4,144,55.6
+PlantVillage,Apple___Apple_scab,95,90,94.7,84,88.4
+PlantVillage,Apple___Black_rot,94,83,88.3,63,67.0
+PlantVillage,Apple___Cedar_apple_rust,42,38,90.5,38,90.5
+PlantVillage,Apple___healthy,248,234,94.4,169,68.1
+PlantVillage,Blueberry___healthy,226,140,61.9,94,41.6
+PlantVillage,Cherry_(including_sour)___Powdery_mildew,159,144,90.6,127,79.9
+PlantVillage,Cherry_(including_sour)___healthy,129,66,51.2,22,17.1
+PlantVillage,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,78,76,97.4,76,97.4
+PlantVillage,Corn_(maize)___Common_rust_,180,179,99.4,176,97.8
+PlantVillage,Corn_(maize)___Northern_Leaf_Blight,149,145,97.3,144,96.6
+PlantVillage,Corn_(maize)___healthy,175,168,96.0,168,96.0
+PlantVillage,Grape___Black_rot,177,162,91.5,118,66.7
+PlantVillage,Grape___Esca_(Black_Measles),208,202,97.1,138,66.3
+PlantVillage,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),162,160,98.8,148,91.4
+PlantVillage,Grape___healthy,64,35,54.7,28,43.8
+PlantVillage,Orange___Haunglongbing_(Citrus_greening),827,603,72.9,411,49.7
+PlantVillage,Peach___Bacterial_spot,346,345,99.7,323,93.4
+PlantVillage,Peach___healthy,55,55,100.0,45,81.8
+PlantVillage,"Pepper,_bell___Bacterial_spot",151,135,89.4,110,72.8
+PlantVillage,"Pepper,_bell___healthy",223,149,66.8,73,32.7
+PlantVillage,Potato___Early_blight,150,148,98.7,128,85.3
+PlantVillage,Potato___Late_blight,150,149,99.3,91,60.7
+PlantVillage,Potato___healthy,24,19,79.2,13,54.2
+PlantVillage,Raspberry___healthy,57,8,14.0,4,7.0
+PlantVillage,Soybean___healthy,764,551,72.1,103,13.5
+PlantVillage,Squash___Powdery_mildew,276,262,94.9,262,94.9
+PlantVillage,Strawberry___Leaf_scorch,167,147,88.0,129,77.2
+PlantVillage,Strawberry___healthy,69,53,76.8,43,62.3
+PlantVillage,Tomato___Bacterial_spot,320,306,95.6,205,64.1
+PlantVillage,Tomato___Early_blight,150,150,100.0,126,84.0
+PlantVillage,Tomato___Late_blight,287,258,89.9,230,80.1
+PlantVillage,Tomato___Leaf_Mold,144,144,100.0,115,79.9
+PlantVillage,Tomato___Septoria_leaf_spot,267,253,94.8,216,80.9
+PlantDoc,Apple Scab Leaf,10,10,100.0,10,100.0
+PlantDoc,Apple leaf,9,9,100.0,9,100.0
+PlantDoc,Apple rust leaf,10,10,100.0,10,100.0
+PlantDoc,Bell_pepper leaf,8,8,100.0,8,100.0
+PlantDoc,Bell_pepper leaf spot,9,9,100.0,9,100.0
+PlantDoc,Blueberry leaf,11,10,90.9,10,90.9
+PlantDoc,Cherry leaf,10,10,100.0,10,100.0
+PlantDoc,Corn Gray leaf spot,4,3,75.0,3,75.0
+PlantDoc,Corn leaf blight,12,9,75.0,9,75.0
+PlantDoc,Corn rust leaf,10,10,100.0,10,100.0
+PlantDoc,Peach leaf,9,9,100.0,9,100.0
+PlantDoc,Potato leaf early blight,8,5,62.5,5,62.5
+PlantDoc,Potato leaf late blight,8,5,62.5,5,62.5
+PlantDoc,Raspberry leaf,7,7,100.0,7,100.0
+PlantDoc,Soyabean leaf,8,7,87.5,7,87.5
+PlantDoc,Squash Powdery mildew leaf,6,5,83.3,5,83.3
+PlantDoc,Strawberry leaf,8,7,87.5,7,87.5
+PlantDoc,Tomato Early blight leaf,9,8,88.9,8,88.9
+PlantDoc,Tomato Septoria leaf spot,11,9,81.8,9,81.8
+PlantDoc,Tomato leaf,8,8,100.0,8,100.0
+PlantDoc,Tomato leaf bacterial spot,9,7,77.8,7,77.8
+PlantDoc,Tomato leaf late blight,10,9,90.0,9,90.0
+PlantDoc,Tomato leaf mosaic virus,10,10,100.0,10,100.0
+PlantDoc,Tomato leaf yellow virus,6,5,83.3,5,83.3
+PlantDoc,Tomato mold leaf,6,6,100.0,6,100.0
+PlantDoc,grape leaf,12,12,100.0,11,91.7
+PlantDoc,grape leaf black rot,8,8,100.0,8,100.0
+Flowers102,class_001,20,20,100.0,20,100.0
+Flowers102,class_002,40,39,97.5,39,97.5
+Flowers102,class_003,20,20,100.0,20,100.0
+Flowers102,class_004,36,36,100.0,36,100.0
+Flowers102,class_005,45,43,95.6,43,95.6
+Flowers102,class_006,25,25,100.0,25,100.0
+Flowers102,class_007,20,20,100.0,20,100.0
+Flowers102,class_008,65,65,100.0,65,100.0
+Flowers102,class_009,26,26,100.0,26,100.0
+Flowers102,class_010,25,25,100.0,25,100.0
+Flowers102,class_011,67,67,100.0,67,100.0
+Flowers102,class_012,67,62,92.5,62,92.5
+Flowers102,class_013,29,29,100.0,29,100.0
+Flowers102,class_014,28,28,100.0,28,100.0
+Flowers102,class_015,29,28,96.6,28,96.6
+Flowers102,class_016,21,21,100.0,21,100.0
+Flowers102,class_017,65,62,95.4,62,95.4
+Flowers102,class_018,62,61,98.4,61,98.4
+Flowers102,class_019,29,29,100.0,29,100.0
+Flowers102,class_020,36,36,100.0,36,100.0
+Flowers102,class_021,20,20,100.0,20,100.0
+Flowers102,class_022,39,36,92.3,35,89.7
+Flowers102,class_023,71,68,95.8,68,95.8
+Flowers102,class_024,22,22,100.0,22,100.0
+Flowers102,class_025,21,21,100.0,21,100.0
+Flowers102,class_026,21,21,100.0,21,100.0
+Flowers102,class_027,20,20,100.0,20,100.0
+Flowers102,class_028,46,46,100.0,46,100.0
+Flowers102,class_029,58,55,94.8,55,94.8
+Flowers102,class_030,65,62,95.4,62,95.4
+Flowers102,class_031,32,31,96.9,31,96.9
+Flowers102,class_032,25,25,100.0,25,100.0
+Flowers102,class_033,26,26,100.0,26,100.0
+Flowers102,class_034,20,16,80.0,16,80.0
+Flowers102,class_035,23,22,95.7,22,95.7
+Flowers102,class_036,55,53,96.4,53,96.4
+Flowers102,class_037,88,87,98.9,87,98.9
+Flowers102,class_038,36,36,100.0,36,100.0
+Flowers102,class_039,21,19,90.5,19,90.5
+Flowers102,class_040,47,46,97.9,46,97.9
+Flowers102,class_041,107,100,93.5,100,93.5
+Flowers102,class_042,39,39,100.0,39,100.0
+Flowers102,class_043,110,110,100.0,110,100.0
+Flowers102,class_044,73,73,100.0,73,100.0
+Flowers102,class_045,20,20,100.0,20,100.0
+Flowers102,class_046,176,174,98.9,174,98.9
+Flowers102,class_047,47,47,100.0,46,97.9
+Flowers102,class_048,51,50,98.0,50,98.0
+Flowers102,class_049,29,16,55.2,16,55.2
+Flowers102,class_050,72,58,80.6,58,80.6
+Flowers102,class_051,238,237,99.6,237,99.6
+Flowers102,class_052,65,56,86.2,56,86.2
+Flowers102,class_053,73,72,98.6,72,98.6
+Flowers102,class_054,41,40,97.6,40,97.6
+Flowers102,class_055,51,50,98.0,50,98.0
+Flowers102,class_056,89,65,73.0,65,73.0
+Flowers102,class_057,47,47,100.0,46,97.9
+Flowers102,class_058,94,86,91.5,86,91.5
+Flowers102,class_059,47,33,70.2,33,70.2
+Flowers102,class_060,89,39,43.8,39,43.8
+Flowers102,class_061,30,29,96.7,29,96.7
+Flowers102,class_062,35,32,91.4,32,91.4
+Flowers102,class_063,34,4,11.8,4,11.8
+Flowers102,class_064,32,27,84.4,27,84.4
+Flowers102,class_065,82,76,92.7,76,92.7
+Flowers102,class_066,41,7,17.1,7,17.1
+Flowers102,class_067,22,22,100.0,22,100.0
+Flowers102,class_068,34,34,100.0,34,100.0
+Flowers102,class_069,34,32,94.1,32,94.1
+Flowers102,class_070,42,42,100.0,42,100.0
+Flowers102,class_071,58,58,100.0,58,100.0
+Flowers102,class_072,76,74,97.4,74,97.4
+Flowers102,class_073,174,173,99.4,173,99.4
+Flowers102,class_074,151,150,99.3,150,99.3
+Flowers102,class_075,100,100,100.0,100,100.0
+Flowers102,class_076,87,87,100.0,87,100.0
+Flowers102,class_077,231,228,98.7,228,98.7
+Flowers102,class_078,117,108,92.3,108,92.3
+Flowers102,class_079,21,21,100.0,21,100.0
+Flowers102,class_080,85,85,100.0,85,100.0
+Flowers102,class_081,146,143,97.9,143,97.9
+Flowers102,class_082,92,92,100.0,92,100.0
+Flowers102,class_083,111,110,99.1,110,99.1
+Flowers102,class_084,66,66,100.0,65,98.5
+Flowers102,class_085,43,43,100.0,43,100.0
+Flowers102,class_086,38,32,84.2,32,84.2
+Flowers102,class_087,43,43,100.0,43,100.0
+Flowers102,class_088,134,134,100.0,134,100.0
+Flowers102,class_089,164,164,100.0,164,100.0
+Flowers102,class_090,62,62,100.0,62,100.0
+Flowers102,class_091,56,55,98.2,55,98.2
+Flowers102,class_092,46,45,97.8,45,97.8
+Flowers102,class_093,26,25,96.2,25,96.2
+Flowers102,class_094,142,141,99.3,141,99.3
+Flowers102,class_095,108,108,100.0,108,100.0
+Flowers102,class_096,71,71,100.0,71,100.0
+Flowers102,class_097,46,46,100.0,46,100.0
+Flowers102,class_098,62,61,98.4,61,98.4
+Flowers102,class_099,43,43,100.0,43,100.0
+Flowers102,class_100,29,27,93.1,27,93.1
+Flowers102,class_101,38,38,100.0,38,100.0
+Flowers102,class_102,28,27,96.4,27,96.4
+CUB,001.Black_footed_Albatross,30,30,100.0,30,100.0
+CUB,002.Laysan_Albatross,30,30,100.0,30,100.0
+CUB,003.Sooty_Albatross,28,28,100.0,28,100.0
+CUB,004.Groove_billed_Ani,30,30,100.0,30,100.0
+CUB,005.Crested_Auklet,14,14,100.0,14,100.0
+CUB,006.Least_Auklet,11,11,100.0,11,100.0
+CUB,007.Parakeet_Auklet,23,23,100.0,23,100.0
+CUB,008.Rhinoceros_Auklet,18,18,100.0,16,88.9
+CUB,009.Brewer_Blackbird,29,29,100.0,28,96.6
+CUB,010.Red_winged_Blackbird,30,30,100.0,29,96.7
+CUB,011.Rusty_Blackbird,30,30,100.0,30,100.0
+CUB,012.Yellow_headed_Blackbird,26,26,100.0,24,92.3
+CUB,013.Bobolink,30,29,96.7,22,73.3
+CUB,014.Indigo_Bunting,30,30,100.0,30,100.0
+CUB,015.Lazuli_Bunting,28,28,100.0,28,100.0
+CUB,016.Painted_Bunting,28,28,100.0,28,100.0
+CUB,017.Cardinal,27,27,100.0,27,100.0
+CUB,018.Spotted_Catbird,15,15,100.0,15,100.0
+CUB,019.Gray_Catbird,29,29,100.0,29,100.0
+CUB,020.Yellow_breasted_Chat,29,29,100.0,29,100.0
+CUB,021.Eastern_Towhee,30,30,100.0,30,100.0
+CUB,022.Chuck_will_Widow,26,26,100.0,26,100.0
+CUB,023.Brandt_Cormorant,29,29,100.0,29,100.0
+CUB,024.Red_faced_Cormorant,22,22,100.0,22,100.0
+CUB,025.Pelagic_Cormorant,30,30,100.0,30,100.0
+CUB,026.Bronzed_Cowbird,30,29,96.7,29,96.7
+CUB,027.Shiny_Cowbird,30,30,100.0,30,100.0
+CUB,028.Brown_Creeper,29,29,100.0,29,100.0
+CUB,029.American_Crow,30,30,100.0,30,100.0
+CUB,030.Fish_Crow,30,30,100.0,29,96.7
+CUB,031.Black_billed_Cuckoo,30,29,96.7,29,96.7
+CUB,032.Mangrove_Cuckoo,23,23,100.0,23,100.0
+CUB,033.Yellow_billed_Cuckoo,29,29,100.0,29,100.0
+CUB,034.Gray_crowned_Rosy_Finch,29,29,100.0,29,100.0
+CUB,035.Purple_Finch,30,30,100.0,30,100.0
+CUB,036.Northern_Flicker,30,30,100.0,30,100.0
+CUB,037.Acadian_Flycatcher,29,29,100.0,29,100.0
+CUB,038.Great_Crested_Flycatcher,30,30,100.0,29,96.7
+CUB,039.Least_Flycatcher,29,29,100.0,29,100.0
+CUB,040.Olive_sided_Flycatcher,30,30,100.0,30,100.0
+CUB,041.Scissor_tailed_Flycatcher,30,30,100.0,30,100.0
+CUB,042.Vermilion_Flycatcher,30,30,100.0,28,93.3
+CUB,043.Yellow_bellied_Flycatcher,29,29,100.0,29,100.0
+CUB,044.Frigatebird,30,30,100.0,27,90.0
+CUB,045.Northern_Fulmar,30,30,100.0,30,100.0
+CUB,046.Gadwall,30,30,100.0,30,100.0
+CUB,047.American_Goldfinch,30,30,100.0,30,100.0
+CUB,048.European_Goldfinch,30,30,100.0,30,100.0
+CUB,049.Boat_tailed_Grackle,30,30,100.0,30,100.0
+CUB,050.Eared_Grebe,30,30,100.0,29,96.7
+CUB,051.Horned_Grebe,30,30,100.0,30,100.0
+CUB,052.Pied_billed_Grebe,30,30,100.0,30,100.0
+CUB,053.Western_Grebe,30,30,100.0,30,100.0
+CUB,054.Blue_Grosbeak,30,30,100.0,30,100.0
+CUB,055.Evening_Grosbeak,30,30,100.0,30,100.0
+CUB,056.Pine_Grosbeak,30,30,100.0,30,100.0
+CUB,057.Rose_breasted_Grosbeak,30,30,100.0,30,100.0
+CUB,058.Pigeon_Guillemot,28,28,100.0,28,100.0
+CUB,059.California_Gull,30,30,100.0,30,100.0
+CUB,060.Glaucous_winged_Gull,29,29,100.0,28,96.6
+CUB,061.Heermann_Gull,30,30,100.0,29,96.7
+CUB,062.Herring_Gull,30,30,100.0,29,96.7
+CUB,063.Ivory_Gull,30,30,100.0,29,96.7
+CUB,064.Ring_billed_Gull,30,30,100.0,29,96.7
+CUB,065.Slaty_backed_Gull,20,20,100.0,20,100.0
+CUB,066.Western_Gull,30,30,100.0,30,100.0
+CUB,067.Anna_Hummingbird,30,30,100.0,28,93.3
+CUB,068.Ruby_throated_Hummingbird,30,30,100.0,29,96.7
+CUB,069.Rufous_Hummingbird,30,30,100.0,30,100.0
+CUB,070.Green_Violetear,30,30,100.0,30,100.0
+CUB,071.Long_tailed_Jaeger,30,30,100.0,29,96.7
+CUB,072.Pomarine_Jaeger,30,30,100.0,26,86.7
+CUB,073.Blue_Jay,30,30,100.0,30,100.0
+CUB,074.Florida_Jay,30,30,100.0,30,100.0
+CUB,075.Green_Jay,27,27,100.0,27,100.0
+CUB,076.Dark_eyed_Junco,30,30,100.0,30,100.0
+CUB,077.Tropical_Kingbird,30,30,100.0,30,100.0
+CUB,078.Gray_Kingbird,29,29,100.0,26,89.7
+CUB,079.Belted_Kingfisher,30,30,100.0,30,100.0
+CUB,080.Green_Kingfisher,30,29,96.7,28,93.3
+CUB,081.Pied_Kingfisher,30,30,100.0,29,96.7
+CUB,082.Ringed_Kingfisher,30,30,100.0,27,90.0
+CUB,083.White_breasted_Kingfisher,30,30,100.0,30,100.0
+CUB,084.Red_legged_Kittiwake,23,23,100.0,23,100.0
+CUB,085.Horned_Lark,30,30,100.0,30,100.0
+CUB,086.Pacific_Loon,30,30,100.0,29,96.7
+CUB,087.Mallard,30,28,93.3,28,93.3
+CUB,088.Western_Meadowlark,30,30,100.0,30,100.0
+CUB,089.Hooded_Merganser,30,30,100.0,29,96.7
+CUB,090.Red_breasted_Merganser,30,29,96.7,28,93.3
+CUB,091.Mockingbird,30,30,100.0,29,96.7
+CUB,092.Nighthawk,30,30,100.0,29,96.7
+CUB,093.Clark_Nutcracker,30,30,100.0,29,96.7
+CUB,094.White_breasted_Nuthatch,30,30,100.0,30,100.0
+CUB,095.Baltimore_Oriole,30,30,100.0,30,100.0
+CUB,096.Hooded_Oriole,30,29,96.7,29,96.7
+CUB,097.Orchard_Oriole,29,29,100.0,29,100.0
+CUB,098.Scott_Oriole,30,30,100.0,30,100.0
+CUB,099.Ovenbird,30,30,100.0,30,100.0
+CUB,100.Brown_Pelican,30,30,100.0,29,96.7
+CUB,101.White_Pelican,20,20,100.0,20,100.0
+CUB,102.Western_Wood_Pewee,30,30,100.0,29,96.7
+CUB,103.Sayornis,30,30,100.0,30,100.0
+CUB,104.American_Pipit,30,30,100.0,30,100.0
+CUB,105.Whip_poor_Will,19,19,100.0,19,100.0
+CUB,106.Horned_Puffin,30,30,100.0,30,100.0
+CUB,107.Common_Raven,30,30,100.0,29,96.7
+CUB,108.White_necked_Raven,30,30,100.0,29,96.7
+CUB,109.American_Redstart,30,30,100.0,30,100.0
+CUB,110.Geococcyx,30,30,100.0,30,100.0
+CUB,111.Loggerhead_Shrike,30,30,100.0,28,93.3
+CUB,112.Great_Grey_Shrike,30,30,100.0,30,100.0
+CUB,113.Baird_Sparrow,20,20,100.0,20,100.0
+CUB,114.Black_throated_Sparrow,30,30,100.0,29,96.7
+CUB,115.Brewer_Sparrow,29,28,96.6,28,96.6
+CUB,116.Chipping_Sparrow,30,30,100.0,30,100.0
+CUB,117.Clay_colored_Sparrow,29,29,100.0,29,100.0
+CUB,118.House_Sparrow,30,30,100.0,30,100.0
+CUB,119.Field_Sparrow,29,29,100.0,29,100.0
+CUB,120.Fox_Sparrow,30,30,100.0,30,100.0
+CUB,121.Grasshopper_Sparrow,30,30,100.0,30,100.0
+CUB,122.Harris_Sparrow,30,30,100.0,30,100.0
+CUB,123.Henslow_Sparrow,30,30,100.0,30,100.0
+CUB,124.Le_Conte_Sparrow,29,29,100.0,29,100.0
+CUB,125.Lincoln_Sparrow,29,29,100.0,29,100.0
+CUB,126.Nelson_Sharp_tailed_Sparrow,30,30,100.0,30,100.0
+CUB,127.Savannah_Sparrow,30,30,100.0,30,100.0
+CUB,128.Seaside_Sparrow,30,30,100.0,29,96.7
+CUB,129.Song_Sparrow,30,30,100.0,30,100.0
+CUB,130.Tree_Sparrow,30,30,100.0,30,100.0
+CUB,131.Vesper_Sparrow,30,30,100.0,28,93.3
+CUB,132.White_crowned_Sparrow,30,30,100.0,30,100.0
+CUB,133.White_throated_Sparrow,30,30,100.0,30,100.0
+CUB,134.Cape_Glossy_Starling,30,30,100.0,29,96.7
+CUB,135.Bank_Swallow,30,30,100.0,30,100.0
+CUB,136.Barn_Swallow,30,30,100.0,30,100.0
+CUB,137.Cliff_Swallow,30,30,100.0,29,96.7
+CUB,138.Tree_Swallow,30,30,100.0,29,96.7
+CUB,139.Scarlet_Tanager,30,30,100.0,30,100.0
+CUB,140.Summer_Tanager,30,30,100.0,30,100.0
+CUB,141.Artic_Tern,29,29,100.0,29,100.0
+CUB,142.Black_Tern,30,30,100.0,28,93.3
+CUB,143.Caspian_Tern,30,30,100.0,28,93.3
+CUB,144.Common_Tern,30,30,100.0,29,96.7
+CUB,145.Elegant_Tern,30,30,100.0,29,96.7
+CUB,146.Forsters_Tern,30,30,100.0,30,100.0
+CUB,147.Least_Tern,30,30,100.0,30,100.0
+CUB,148.Green_tailed_Towhee,30,30,100.0,30,100.0
+CUB,149.Brown_Thrasher,29,29,100.0,29,100.0
+CUB,150.Sage_Thrasher,30,30,100.0,30,100.0
+CUB,151.Black_capped_Vireo,21,20,95.2,20,95.2
+CUB,152.Blue_headed_Vireo,30,30,100.0,30,100.0
+CUB,153.Philadelphia_Vireo,29,29,100.0,29,100.0
+CUB,154.Red_eyed_Vireo,30,30,100.0,30,100.0
+CUB,155.Warbling_Vireo,30,30,100.0,30,100.0
+CUB,156.White_eyed_Vireo,30,30,100.0,30,100.0
+CUB,157.Yellow_throated_Vireo,29,29,100.0,29,100.0
+CUB,158.Bay_breasted_Warbler,30,30,100.0,30,100.0
+CUB,159.Black_and_white_Warbler,30,30,100.0,30,100.0
+CUB,160.Black_throated_Blue_Warbler,29,29,100.0,29,100.0
+CUB,161.Blue_winged_Warbler,30,30,100.0,30,100.0
+CUB,162.Canada_Warbler,30,30,100.0,30,100.0
+CUB,163.Cape_May_Warbler,30,30,100.0,30,100.0
+CUB,164.Cerulean_Warbler,30,29,96.7,29,96.7
+CUB,165.Chestnut_sided_Warbler,30,30,100.0,30,100.0
+CUB,166.Golden_winged_Warbler,29,28,96.6,28,96.6
+CUB,167.Hooded_Warbler,30,30,100.0,30,100.0
+CUB,168.Kentucky_Warbler,29,29,100.0,29,100.0
+CUB,169.Magnolia_Warbler,29,29,100.0,29,100.0
+CUB,170.Mourning_Warbler,30,30,100.0,30,100.0
+CUB,171.Myrtle_Warbler,30,30,100.0,30,100.0
+CUB,172.Nashville_Warbler,30,30,100.0,30,100.0
+CUB,173.Orange_crowned_Warbler,30,30,100.0,30,100.0
+CUB,174.Palm_Warbler,30,30,100.0,29,96.7
+CUB,175.Pine_Warbler,30,30,100.0,30,100.0
+CUB,176.Prairie_Warbler,30,30,100.0,30,100.0
+CUB,177.Prothonotary_Warbler,30,29,96.7,29,96.7
+CUB,178.Swainson_Warbler,26,26,100.0,25,96.2
+CUB,179.Tennessee_Warbler,29,29,100.0,29,100.0
+CUB,180.Wilson_Warbler,30,30,100.0,30,100.0
+CUB,181.Worm_eating_Warbler,29,29,100.0,29,100.0
+CUB,182.Yellow_Warbler,30,30,100.0,30,100.0
+CUB,183.Northern_Waterthrush,30,30,100.0,30,100.0
+CUB,184.Louisiana_Waterthrush,30,30,100.0,30,100.0
+CUB,185.Bohemian_Waxwing,30,30,100.0,30,100.0
+CUB,186.Cedar_Waxwing,30,30,100.0,29,96.7
+CUB,187.American_Three_toed_Woodpecker,20,20,100.0,20,100.0
+CUB,188.Pileated_Woodpecker,30,30,100.0,30,100.0
+CUB,189.Red_bellied_Woodpecker,30,30,100.0,30,100.0
+CUB,190.Red_cockaded_Woodpecker,29,29,100.0,29,100.0
+CUB,191.Red_headed_Woodpecker,30,30,100.0,30,100.0
+CUB,192.Downy_Woodpecker,30,30,100.0,30,100.0
+CUB,193.Bewick_Wren,30,30,100.0,30,100.0
+CUB,194.Cactus_Wren,30,30,100.0,30,100.0
+CUB,195.Carolina_Wren,30,30,100.0,30,100.0
+CUB,196.House_Wren,30,30,100.0,30,100.0
+CUB,197.Marsh_Wren,30,29,96.7,29,96.7
+CUB,198.Rock_Wren,30,30,100.0,30,100.0
+CUB,199.Winter_Wren,30,30,100.0,30,100.0
+CUB,200.Common_Yellowthroat,30,30,100.0,30,100.0
