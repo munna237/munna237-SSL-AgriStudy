@@ -101,6 +101,51 @@ for _d, _n in _DSN.items():
     top_figs.append(f"\\begin{{figure}}[p]\n\\centering\n\\includegraphics[width=\\textwidth]{{figures/supp/top_pairs_{_d}.jpg}}\n"
                     f"\\caption{{\\textbf{{{_n}: most similar and near-threshold test--train pairs.}} Each pair shows the test image (left) and its nearest training or validation image (right), with cosine similarity, Hamming distance and label agreement (green: same label; red: different). Top: the eight most similar test images. Middle and bottom: eight random test images from nearest cosine 0.93--0.95 and 0.95--0.97 (fewer where the band has fewer images).}}\n"
                     f"\\label{{fig:s-top-{_d}}}\n\\end{{figure}}")
+# ---- Section: post-acceptance revision analyses (notebook 18) ----
+_R18 = lambda f: pd.read_csv(_os.path.join(_SD, f))
+_RET = _R18('class_retention.csv'); _BA = _R18('balanced_accuracy.csv'); _RI = _R18('random_init_baseline.csv'); _GR = _R18('grouped_resplit_tests.csv')
+_NM = {'imagenet_dino': 'ImageNet DINO', 'rice_1k': 'RiceLeaf-1k', 'rice_5k': 'RiceLeaf-5k', 'rice_full': 'RiceLeaf-full', 'pv_full': 'PlantVillage-full',
+       'inet_n996': 'ImageNet-996', 'inet_n4671': 'ImageNet-4,671', 'inet_n6835': 'ImageNet-6,835', 'inet_n30829': 'ImageNet-30,829',
+       'florabd_full_scratch': 'FloraBD-full', 'florabd_cont_in': 'IN$\\rightarrow$FloraBD', 'rice_cont_in': 'IN$\\rightarrow$RiceLeaf',
+       'dinov2_vits14': 'DINOv2 ViT-S/14', 'random_init_vits16': 'Random-init ViT-S/16'}
+_TS = {'full': 'Full', 'cos0.95': 'cos $\\geq$ 0.95', 'cos0.95+phash8': 'cos $\\cup$ pHash'}
+def _ci(d, lo, hi): return f"${d:+.2f}$ {{\\scriptsize[{lo:+.1f}, {hi:+.1f}]}}"
+ret_rows = []
+for _, r in _RET[_RET.dataset == 'RiceLeaf'].iterrows():
+    ret_rows.append(f"RiceLeafDiseaseBD & {r['class']} & {int(r['test (full)'])} & {int(r['kept cos0.95'])} ({r['kept cos0.95 (%)']:.1f}) & {int(r['kept cos0.95+phash8'])} ({r['kept cos0.95+phash8 (%)']:.1f}) \\\\")
+ret_rows.append('\\hline')
+for _d, _n in (('FloraBD', 'FloraBD'), ('PlantVillage', 'PlantVillage'), ('PlantDoc', 'PlantDoc'), ('Flowers102', 'Flowers-102'), ('CUB', 'CUB-200-2011')):
+    g = _RET[_RET.dataset == _d]; k = g['kept cos0.95 (%)']
+    ret_rows.append(f"{_n} & {len(g)} classes: min / median / max & {int(g['test (full)'].sum()):,} & {k.min():.1f} / {k.median():.1f} / {k.max():.1f}\\% & {int((g['kept cos0.95'] < 10).sum())} classes with $<$10 kept \\\\")
+ba_rows = []
+for (a, b) in (('rice_1k', 'inet_n996'), ('rice_5k', 'inet_n4671'), ('rice_full', 'inet_n6835'), ('rice_full', 'imagenet_dino'), ('rice_cont_in', 'imagenet_dino')):
+    for ts in ('full', 'cos0.95', 'cos0.95+phash8'):
+        r = _BA[(_BA.dataset == 'RiceLeaf') & (_BA.model == a) & (_BA.reference == b) & (_BA['test set'] == ts)].iloc[0]
+        ba_rows.append(f"{_NM[a]} $-$ {_NM[b]} & {_TS[ts]} & {int(r.n_test)} & {_ci(r.d_acc, r.acc_lo, r.acc_hi)} & {_ci(r.d_bal, r.bal_lo, r.bal_hi)} \\\\")
+_s = lambda lo, hi: '+' if lo > 0 else ('$-$' if hi < 0 else '0')
+_BA['v_acc'] = [_s(l, h) for l, h in zip(_BA.acc_lo, _BA.acc_hi)]; _BA['v_bal'] = [_s(l, h) for l, h in zip(_BA.bal_lo, _BA.bal_hi)]
+_FLIP = _BA[_BA.v_acc != _BA.v_bal]
+flip_txt = '; '.join(f"{_NM.get(r.model, r.model)} $-$ {_NM.get(r.reference, r.reference)} on {r.dataset} ({_TS[r['test set']]}): {r.d_acc:+.2f} vs {r.d_bal:+.2f}" for _, r in _FLIP.iterrows())
+n_ba = len(_BA); n_flip = len(_FLIP)
+ri_rows = []
+for _, r in _RI.iterrows():
+    ri_rows.append(f"{'RiceLeafDiseaseBD' if r.dataset == 'RiceLeaf' else 'FloraBD'} & {_TS[r['test set']]} & {int(r.n_test)} & {r.acc_random:.2f} & {'ImageNet DINO' if r.vs == 'imagenet_dino' else ('RiceLeaf-full' if r.dataset == 'RiceLeaf' else 'FloraBD-full')} & {r.acc_vs:.2f} & {_ci(r.d_acc, r.acc_lo, r.acc_hi)} \\\\")
+gr_rows = []
+_KEEP = [('rice_1k', 'inet_n996'), ('rice_5k', 'inet_n4671'), ('rice_full', 'inet_n6835'), ('pv_full', 'inet_n30829'), ('rice_full', 'imagenet_dino'),
+         ('florabd_full_scratch', 'imagenet_dino'), ('rice_cont_in', 'imagenet_dino'), ('florabd_cont_in', 'imagenet_dino'), ('dinov2_vits14', 'imagenet_dino'),
+         ('random_init_vits16', 'imagenet_dino'), ('rice_5k', 'imagenet_dino')]
+for t in ('RiceLeaf', 'FloraBD'):
+    g = _GR[_GR.dataset == t]
+    for a, b in _KEEP:
+        cells = []
+        for sd in (0, 1, 2):
+            r = g[(g.model == a) & (g.reference == b) & (g.seed == sd)]
+            cells.append('--' if r.empty else _ci(r.iloc[0].d_acc, r.iloc[0].acc_lo, r.iloc[0].acc_hi) + ('$^{*}$' if r.iloc[0].p_holm < 0.05 else ''))
+        if all(c == '--' for c in cells): continue
+        gr_rows.append(f"{'RiceLeafDiseaseBD' if t == 'RiceLeaf' else 'FloraBD'} & {_NM[a]} $-$ {_NM[b]} & " + ' & '.join(cells) + ' \\\\')
+    gr_rows.append('\\hline')
+gr_rows = gr_rows[:-1]
+gr_ref = '; '.join(f"seed {sd}: {g0.acc_b.iloc[0]:.2f}\\%" for sd, g0 in _GR[(_GR.dataset == 'RiceLeaf') & (_GR.reference == 'imagenet_dino')].groupby('seed'))
 dep_rows = [f"{r.model} & {r.params_M:.2f} & {r.size_MB:.1f} & {r.GMACs:.3f} & {r.cpu_ms_1thread_median:.1f} & {r.cpu_ms_allthreads_median:.1f} \\\\" for r in D.itertuples()]
 
 # ---- Table S3: detector agreement ----
@@ -471,6 +516,76 @@ Dataset & Images & Extra MD5 copies & cos twin (\%) & pHash twin (\%) & Groups (
 
 """ + "\n".join(top_figs) + r"""
 
+\section{Post-acceptance revision analyses}
+These analyses answer the reviewers of the accepted manuscript and use only existing checkpoints, cached features and per-image predictions (notebook \texttt{18\_revision\_analyses\_CPU}).
+
+\textbf{Retained test sets.} Table~\ref{tab:s-ret} gives the number of test images kept per class after removing flagged near-duplicates. Table~\ref{tab:s-ba} compares accuracy with balanced accuracy (mean per-class recall) for the main rice comparisons. Over all """ + str(n_ba) + r""" comparisons checked (every arm against ImageNet DINO and the four local--generic pairs, on five targets and three test sets), the verdict of the 95\% interval (below, including or above zero) differed between the two metrics in """ + str(n_flip) + r""": """ + flip_txt + r""".
+
+\textbf{Random-init baseline.} Table~\ref{tab:s-ri}: DINO ViT-S/16 with random weights (seed 0), with the tuned linear probe of the main paper. Frozen random features are not supervised training from scratch.
+
+\textbf{Grouped re-split.} Table~\ref{tab:s-gr}: images joined by cosine $\geq 0.95$, identical MD5 or pHash $\leq 8$ over all splits form groups; whole groups are assigned to new splits of the original sizes, stratified by majority class, and linear probes are refit with $C$ selected on the grouped validation split. ImageNet DINO accuracy on the grouped rice test splits: """ + gr_ref + r""". The grouped splits (file, label, group, original and grouped split) are released as \texttt{grouped\_splits.csv.gz}.
+
+\begin{table}[h]
+\centering\small
+\caption{\textbf{Test images kept per class after removing flagged near-duplicates} (cos: cosine $\geq 0.95$ $\cup$ MD5; cos $\cup$ pHash adds pHash $\leq 8$). RiceLeafDiseaseBD per class; other datasets summarized.}
+\label{tab:s-ret}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrr}
+\hline
+Dataset & Class & Test (full) & Kept, cos (\%) & Kept, cos $\cup$ pHash (\%) \\
+\hline
+""" + "\n".join(ret_rows) + r"""
+\hline
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{\textbf{Accuracy and balanced accuracy differences on RiceLeafDiseaseBD} (points, 95\% paired bootstrap CI over test images, 2,000 resamples).}
+\label{tab:s-ba}
+\setlength{\tabcolsep}{3pt}
+\footnotesize
+\begin{tabular}{llrcc}
+\hline
+Comparison & Test set & $n$ & $\Delta$ accuracy & $\Delta$ balanced accuracy \\
+\hline
+""" + "\n".join(ba_rows) + r"""
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{\textbf{Random-init baseline} (DINO ViT-S/16, random weights, seed 0; tuned linear probe): accuracy (\%) and difference (points, 95\% paired bootstrap CI).}
+\label{tab:s-ri}
+\setlength{\tabcolsep}{3pt}
+\footnotesize
+\begin{tabular}{llrrlrc}
+\hline
+Target & Test set & $n$ & Random init & Compared with & Accuracy & $\Delta$ \\
+\hline
+""" + "\n".join(ri_rows) + r"""
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{\textbf{Grouped re-split: linear-probe accuracy differences} (points, 95\% paired bootstrap CI) per split seed. $^{*}$Significant (McNemar, Holm over the 17 comparisons of each RiceLeafDiseaseBD split and the 9 of the FloraBD split). FloraBD was split with one seed and fewer arms.}
+\label{tab:s-gr}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccc}
+\hline
+Target & Comparison & Seed 0 & Seed 1 & Seed 2 \\
+\hline
+""" + "\n".join(gr_rows) + r"""
+\hline
+\end{tabular}}
+\end{table}
+
+\clearpage
 \bibliographystyle{IEEEtran}
 \bibliography{references}
 \end{document}
